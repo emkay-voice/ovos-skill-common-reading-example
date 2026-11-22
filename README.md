@@ -42,7 +42,7 @@ into the bus handlers and actually works - it's the same approach as
 Use this when your source is a plain website with no feed: fetch an
 index page, then fetch and parse each item's own page. **Not wired into
 this skill's bus handlers** (that would duplicate
-[ovos-skill-andersen-tales](https://github.com/andlo/ovos-skill-andersen-tales)
+[ovos-skill-andersen-tales](https://github.com/emkay-voice/ovos-skill-andersen-tales)
 as a real content source) - copy the methods into your own provider
 class instead. The exact selectors here (`itemprop="name"`,
 `itemprop="text"`) are specific to andersenstories.com; your source will
@@ -159,7 +159,7 @@ too, not falsely claim to be present.
 8. Write tests before you trust any of it (see `tests/` here for the shape)
 
 See existing real providers for full worked examples:
-[ovos-skill-andersen-tales](https://github.com/andlo/ovos-skill-andersen-tales)
+[ovos-skill-andersen-tales](https://github.com/emkay-voice/ovos-skill-andersen-tales)
 (Pattern B), [ovos-skill-ovosblog](https://github.com/andlo/ovos-skill-ovosblog)
 (Pattern A, with translation).
 
