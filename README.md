@@ -1,4 +1,4 @@
-# <img src='story-512.png' card_color='#40DBB0' width='50' height='50' style='vertical-align:bottom'/> Common Reading - Example Provider
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Common Reading - Example Provider
 
 A **template**, not a product. Copy this repo and adapt it to build your
 own provider skill for
@@ -168,3 +168,7 @@ See existing real providers for full worked examples:
 
 ## Tags
 #template #example #provider #orchestrator
+
+## License
+
+Apache-2.0
