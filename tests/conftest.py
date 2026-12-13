@@ -49,7 +49,7 @@ def skill(tmp_path, monkeypatch):
     s._translator = None
     s._translator_failed = False
     s._translated_titles_cache = {}
-    # matches locale/en-us/collection.voc - most tests don't exercise
+    # matches locale/en-US/collection.voc - most tests don't exercise
     # _load_collection_aliases() itself, they just need this
     # pre-populated the way initialize() would leave it
     s._collection_aliases = ["openvoiceos blog", "ovos blog", "open voice os blog", "the openvoiceos blog"]

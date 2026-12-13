@@ -138,10 +138,10 @@ PER PROVIDER, THIS TEMPLATE ONLY SHOWS *HOW*, NOT WHETHER:
      thing") and locale/<lang>/collection_meta.json
      (`{"author": "...", "collection": "..."}`) for every language in
      your SUPPORTED_LANGUAGES set. You only need ONE folder per
-     canonical language (e.g. locale/en-us/, not separate en-gb/en-au/
+     canonical language (e.g. locale/en-US/, not separate en-gb/en-au/
      folders) - self.resources already does distance-based language
      fallback (langcodes.tag_distance) when resolving these files, so a
-     device on 'en-gb' automatically finds locale/en-us/.
+     device on 'en-gb' automatically finds locale/en-US/.
 
      This also means every language needs its own locale/<lang>/
      skill.json, not just en-us - per the OVOS technical manual, that's
